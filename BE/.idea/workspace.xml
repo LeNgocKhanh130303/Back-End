@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="e37f43b2-95d5-4c2c-ad71-70a3832db988" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/BackendApplication.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/BackendApplication.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/auth/AuthenticationController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/auth/AuthenticationController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/auth/AuthenticationRequest$AuthenticationRequestBuilder.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/auth/AuthenticationRequest$AuthenticationRequestBuilder.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/auth/AuthenticationRequest.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/auth/AuthenticationRequest.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/auth/AuthenticationResponse$AuthenticationResponseBuilder.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/auth/AuthenticationResponse$AuthenticationResponseBuilder.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/auth/AuthenticationResponse.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/auth/AuthenticationResponse.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/auth/AuthenticationService.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/auth/AuthenticationService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/auth/RegisterRequest$RegisterRequestBuilder.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/auth/RegisterRequest$RegisterRequestBuilder.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/auth/RegisterRequest.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/auth/RegisterRequest.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/auth/ResetPasswordController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/auth/ResetPasswordController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/config/ApplicationConfig.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/config/ApplicationConfig.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/config/JwtAuthenticationFilter.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/config/JwtAuthenticationFilter.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/config/MailConfig.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/config/MailConfig.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/config/OAuth2Config.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/config/OAuth2Config.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/config/OpenAPIConfig.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/config/OpenAPIConfig.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/config/SecurityConfiguration.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/config/SecurityConfiguration.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/config/VNPayConfig.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/config/VNPayConfig.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/controller/AccountController$CreateAccountBalanceRequest.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/controller/AccountController$CreateAccountBalanceRequest.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/controller/AccountController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/controller/AccountController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/controller/BillController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/controller/BillController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/controller/BlogController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/controller/BlogController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/controller/CommentBlogController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/controller/CommentBlogController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/controller/CommentController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/controller/CommentController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/controller/ContactController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/controller/ContactController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/controller/DepositController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/controller/DepositController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/controller/ExcelController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/controller/ExcelController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/controller/FavoriteController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/controller/FavoriteController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/controller/GameController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/controller/GameController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/controller/GameSystemRequirementController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/controller/GameSystemRequirementController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/controller/GameTypeController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/controller/GameTypeController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/controller/GroupController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/controller/GroupController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/controller/KeycodeController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/controller/KeycodeController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/controller/OrderController$CreateOrderRequest.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/controller/OrderController$CreateOrderRequest.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/controller/OrderController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/controller/OrderController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/controller/OrderDetailController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/controller/OrderDetailController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/controller/PaymentController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/controller/PaymentController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/controller/RankAccountController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/controller/RankAccountController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/controller/RatingController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/controller/RatingController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/controller/ReactionController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/controller/ReactionController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/controller/TestController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/controller/TestController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/controller/TransactionController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/controller/TransactionController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/controller/UserController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/controller/UserController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/dto/AccountDto.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/dto/AccountDto.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/dto/AuthorityDto.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/dto/AuthorityDto.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/dto/BlogDto.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/dto/BlogDto.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/dto/CommentBlogDto.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/dto/CommentBlogDto.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/dto/CommentDto.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/dto/CommentDto.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/dto/CouponDto.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/dto/CouponDto.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/dto/DepositDto.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/dto/DepositDto.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/dto/FavoriteDto.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/dto/FavoriteDto.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/dto/GameDto.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/dto/GameDto.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/dto/GameSystemRequirementDto.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/dto/GameSystemRequirementDto.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/dto/GameTypeDto.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/dto/GameTypeDto.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/dto/GroupAccountDto.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/dto/GroupAccountDto.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/dto/GroupDto.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/dto/GroupDto.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/dto/JoinGroupDto.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/dto/JoinGroupDto.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/dto/KeyCodeDto.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/dto/KeyCodeDto.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/dto/OrderDetailDto.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/dto/OrderDetailDto.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/dto/OrderDto.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/dto/OrderDto.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/dto/RankAccountDto.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/dto/RankAccountDto.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/dto/RatingDto.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/dto/RatingDto.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/dto/ReactionDto.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/dto/ReactionDto.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/dto/RoleDto.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/dto/RoleDto.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/dto/ThrowReactionDTO.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/dto/ThrowReactionDTO.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/dto/UserDto.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/dto/UserDto.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/entity/Account$AccountBuilder.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/entity/Account$AccountBuilder.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/entity/Account.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/entity/Account.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/entity/Blog.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/entity/Blog.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/entity/CartItem.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/entity/CartItem.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/entity/Comment.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/entity/Comment.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/entity/CommentBlog.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/entity/CommentBlog.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/entity/Coupon.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/entity/Coupon.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/entity/Deposit.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/entity/Deposit.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/entity/Favorite.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/entity/Favorite.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/entity/Game.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/entity/Game.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/entity/GameSystemRequirement.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/entity/GameSystemRequirement.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/entity/GameType.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/entity/GameType.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/entity/Group.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/entity/Group.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/entity/KeyCode.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/entity/KeyCode.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/entity/OTP.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/entity/OTP.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/entity/Order.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/entity/Order.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/entity/OrderDetail.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/entity/OrderDetail.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/entity/RankAccount.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/entity/RankAccount.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/entity/Rating.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/entity/Rating.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/entity/Reaction.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/entity/Reaction.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/entity/Role.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/entity/Role.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/entity/User.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/entity/User.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/exception/ResourceDuplicateException.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/exception/ResourceDuplicateException.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/exception/ResourceNotFoundException.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/exception/ResourceNotFoundException.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/mapper/AccountMapper.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/mapper/AccountMapper.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/mapper/BlogMapper.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/mapper/BlogMapper.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/mapper/CommentBlogMapper.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/mapper/CommentBlogMapper.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/mapper/CommentMapper.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/mapper/CommentMapper.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/mapper/CouponMapper.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/mapper/CouponMapper.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/mapper/DepositMapper.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/mapper/DepositMapper.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/mapper/FavoriteMapper.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/mapper/FavoriteMapper.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/mapper/GameMapper.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/mapper/GameMapper.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/mapper/GameSystemrequirementMapper.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/mapper/GameSystemrequirementMapper.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/mapper/GameTypeMapper.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/mapper/GameTypeMapper.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/mapper/GroupMapper.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/mapper/GroupMapper.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/mapper/KeycodeMapper.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/mapper/KeycodeMapper.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/mapper/OrderDetailMapper.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/mapper/OrderDetailMapper.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/mapper/OrderMapper.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/mapper/OrderMapper.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/mapper/RankTypeMapper.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/mapper/RankTypeMapper.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/mapper/RatingMapper.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/mapper/RatingMapper.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/mapper/RoleMapper.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/mapper/RoleMapper.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/mapper/UserMapper.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/mapper/UserMapper.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/repository/AccountRepository.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/repository/AccountRepository.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/repository/BlogRepository.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/repository/BlogRepository.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/repository/CommentBlogRepository.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/repository/CommentBlogRepository.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/repository/CommentRepository.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/repository/CommentRepository.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/repository/DepositRepository.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/repository/DepositRepository.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/repository/FavoriteRepository.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/repository/FavoriteRepository.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/repository/GameRepository.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/repository/GameRepository.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/repository/GameSystemRequirementRepository.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/repository/GameSystemRequirementRepository.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/repository/GameTypeRepository.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/repository/GameTypeRepository.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/repository/GroupRepository.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/repository/GroupRepository.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/repository/KeycodeRepository.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/repository/KeycodeRepository.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/repository/OTPRepository.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/repository/OTPRepository.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/repository/OrderDetailRepository.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/repository/OrderDetailRepository.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/repository/OrderRepository.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/repository/OrderRepository.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/repository/RankAccountRepository.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/repository/RankAccountRepository.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/repository/RatingRepository.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/repository/RatingRepository.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/repository/ReactionRepository.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/repository/ReactionRepository.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/repository/RoleRepository.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/repository/RoleRepository.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/repository/UserRepository.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/repository/UserRepository.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/response/ResponseData.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/response/ResponseData.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/service/AccountService.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/service/AccountService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/service/BlogService.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/service/BlogService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/service/CommentBlogService.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/service/CommentBlogService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/service/CommentService.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/service/CommentService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/service/ContactService.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/service/ContactService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/service/DepositService.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/service/DepositService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/service/EmailService.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/service/EmailService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/service/FavoriteService.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/service/FavoriteService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/service/GameService.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/service/GameService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/service/GameSystemRequirementService.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/service/GameSystemRequirementService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/service/GameTypeService.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/service/GameTypeService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/service/GroupService.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/service/GroupService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/service/JwtService.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/service/JwtService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/service/KeycodeService.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/service/KeycodeService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/service/OrderDetailService.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/service/OrderDetailService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/service/OrderService.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/service/OrderService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/service/PaymentService.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/service/PaymentService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/service/RankAccountService.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/service/RankAccountService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/service/RatingService.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/service/RatingService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/service/UserService.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/service/UserService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/service/impl/AccountServiceImpl.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/service/impl/AccountServiceImpl.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/service/impl/BlogServiceImpl.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/service/impl/BlogServiceImpl.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/service/impl/CommentBlogServiceImpl.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/service/impl/CommentBlogServiceImpl.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/service/impl/CommentServiceImpl.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/service/impl/CommentServiceImpl.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/service/impl/DepositServiceImpl.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/service/impl/DepositServiceImpl.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/service/impl/ExcelAccountService.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/service/impl/ExcelAccountService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/service/impl/ExcelGameService.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/service/impl/ExcelGameService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/service/impl/ExcelGameSySService.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/service/impl/ExcelGameSySService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/service/impl/ExcelOrderDetaiService.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/service/impl/ExcelOrderDetaiService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/service/impl/ExcelRankTypeService.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/service/impl/ExcelRankTypeService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/service/impl/ExcelUserService.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/service/impl/ExcelUserService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/service/impl/FavoriteServiceImpl.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/service/impl/FavoriteServiceImpl.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/service/impl/GameServiceImpl.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/service/impl/GameServiceImpl.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/service/impl/GameSystemRequirementServiceImpl.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/service/impl/GameSystemRequirementServiceImpl.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/service/impl/GameTypeServiceImpl.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/service/impl/GameTypeServiceImpl.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/service/impl/GenerateAndSendOTPUseCase.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/service/impl/GenerateAndSendOTPUseCase.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/service/impl/GroupServiceImpl.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/service/impl/GroupServiceImpl.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/service/impl/KeycodeServiceImpl.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/service/impl/KeycodeServiceImpl.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/service/impl/OrderDetailServiceImpl.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/service/impl/OrderDetailServiceImpl.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/service/impl/OrderServiceImpl.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/service/impl/OrderServiceImpl.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/service/impl/RankAccountServiceImpl.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/service/impl/RankAccountServiceImpl.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/service/impl/RatingServiceImpl.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/service/impl/RatingServiceImpl.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/service/impl/ResetPasswordUseCase.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/service/impl/ResetPasswordUseCase.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/service/impl/ShoppingCartServiceImpl.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/service/impl/ShoppingCartServiceImpl.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/service/impl/UserServiceImpl.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/service/impl/UserServiceImpl.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/utilies/CouponName.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/utilies/CouponName.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/utilies/ReactionName.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/utilies/ReactionName.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/project/backend/utilies/RoleName.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/project/backend/utilies/RoleName.class" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 1
+}</component>
+  <component name="ProjectId" id="2lBReJpVB4yYR6P81sK1LIMlmRD" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.BackendApplication.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "master",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "D:/FINAL DATN/BE"
+  }
+}]]></component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="e37f43b2-95d5-4c2c-ad71-70a3832db988" name="Changes" comment="" />
+      <created>1724651578229</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1724651578229</updated>
+    </task>
+    <servers />
+  </component>
+</project>
